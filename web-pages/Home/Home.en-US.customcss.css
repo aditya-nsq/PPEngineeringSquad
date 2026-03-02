@@ -1,0 +1,139 @@
+  #content .entity-form,
+  form[action*="login"] {
+    display: none !important;
+  }
+
+  .login-heading-section {
+    display: none !important;
+  }
+
+  .nav {
+    display: none !important;
+  }
+
+  /* Hide default sign-in navbar links
+    .navbar-nav .login-item,
+    .navbar-nav .register-item,
+    .navbar-nav .redeem-invitation-item {
+    display: none !important;
+} */
+
+
+  .custom-entry-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px 40px;
+  }
+
+
+  .entry-card {
+    width: 100%;
+    max-width: 900px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 28px 32px 24px;
+    text-align: center;
+  }
+
+
+  .entry-heading {
+    font-size: 32px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 18px;
+  }
+
+  .entry-divider {
+    border: 0;
+    height: 1px;
+    background: rgba(15, 23, 42, 0.9);
+    margin: 15px auto 16px;
+    max-width: 640px;
+  }
+
+  .entry-subtitle {
+    margin: 0 auto 28px;
+    color: #334155;
+    font-size: 16px;
+    max-width: 560px;
+  }
+
+  .entry-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 4px;
+  }
+
+  .action-box {
+    background: #ffffff;
+    border: 1px solid rgba(2, 6, 23, 0.12);
+    border-radius: 10px;
+    padding: 20px 20px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(16, 24, 40, 0.04);
+    justify-content: space-evenly;
+  }
+
+  .action-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 6px 0 6px;
+  }
+
+  .action-desc {
+    color: #475569;
+    margin: 0 0 14px;
+  }
+
+
+  .btn-entry {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    color: #fff !important;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.1;
+    transition: transform .06s ease, filter .2s ease, box-shadow .2s ease;
+    border: none;
+  }
+
+  .login-btn {
+    background-color: #0F6CBD;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03), 0 8px 14px rgba(15, 108, 189, 0.18);
+  }
+
+  .login-btn:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+  }
+
+  .register-btn {
+    background-color: #10C710;
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.03), 0 8px 14px rgba(16, 199, 16, 0.18);
+  }
+
+  .register-btn:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+  }
+
+
+  @media (max-width: 700px) {
+    .entry-card {
+      padding: 22px 18px;
+    }
+
+    .entry-actions {
+      grid-template-columns: 1fr;
+    }
+
+    .entry-heading {
+      font-size: 28px;
+    }
+  }
