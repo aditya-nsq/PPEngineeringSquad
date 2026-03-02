@@ -1,0 +1,185 @@
+﻿Diagnose log at 2026-03-02T11:59:10Z
+
+AppPath: C:\Users\Aishwarya Temgire\AppData\Local\Programs\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Users\Aishwarya Temgire\AppData\Local\Programs\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+EFC_28912_1592913036=1
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=NSQ190
+GIT_TRACE2_PARENT_SID=f0ace478-ff3e-436a-b8fb-f9dec7e47a82
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\Aishwarya Temgire\OneDrive - NSQUARE XPERTS LLP
+HOMEPATH=\Users\Aishwarya Temgire
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+HOME=C:\Users\Aishwarya Temgire
+PROCESSOR_REVISION=ba03
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+GIT_ASKPASS=c:\Users\Aishwarya Temgire\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass.sh
+TMP=C:\Users\AISHWA~1\AppData\Local\Temp
+TEMP=C:\Users\AISHWA~1\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\Aishwarya Temgire\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+COLORTERM=truecolor
+USERDOMAIN=NSQ190
+ProgramFiles(x86)=C:\Program Files (x86)
+Path=C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/mingw64/libexec/git-core;C:\Users\Aishwarya Temgire\AppData\Local\Programs\Git\mingw64\bin;C:\Users\Aishwarya Temgire\AppData\Local\Programs\Git\usr\bin;C:\Users\Aishwarya Temgire\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\nodejs\;C:\Program Files (x86)\Microsoft SQL Server\110\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\120\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\130\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Users\Aishwarya Temgire\AppData\Local\Microsoft\WindowsApps;C:\Users\Aishwarya Temgire\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Aishwarya Temgire\AppData\Roaming\npm;C:\Users\Aishwarya Temgire\AppData\Local\Programs\Git\cmd
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=6
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 186 Stepping 3, GenuineIntel
+TMPDIR=C:\Users\AISHWA~1\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+TERM_PROGRAM_VERSION=1.108.2
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\Aishwarya Temgire\AppData\Local\Programs\Microsoft VS Code\resources\app\extensions\git\dist\askpass-main.js
+PSModulePath=C:\Users\Aishwarya Temgire\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PUBLIC=C:\Users\Public
+NUMBER_OF_PROCESSORS=12
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_INJECTION=1
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-2414202a0a-sock
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_30636_JNWKFBCWPBHYMPZA
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramW6432=C:\Program Files
+ProgramFiles=C:\Program Files (x86)
+VSCODE_GIT_ASKPASS_NODE=C:\Users\Aishwarya Temgire\AppData\Local\Programs\Microsoft VS Code\Code.exe
+SystemRoot=C:\WINDOWS
+SESSIONNAME=Console
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\NSQ190
+GIT_EXEC_PATH=C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/mingw64/libexec/git-core
+USERDOMAIN_ROAMINGPROFILE=NSQ190
+APPDATA=C:\Users\Aishwarya Temgire\AppData\Roaming
+HOMEDRIVE=C:
+OneDriveCommercial=C:\Users\Aishwarya Temgire\OneDrive - NSQUARE XPERTS LLP
+USERNAME=Aishwarya Temgire
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+USERPROFILE=C:\Users\Aishwarya Temgire
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\Aishwarya Temgire\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\Aishwarya Temgire\AppData\Local\Temp\f2c04a9d87903f6a26bc9e7d'... OK
+Reading from temporary file 'C:\Users\Aishwarya Temgire\AppData\Local\Temp\f2c04a9d87903f6a26bc9e7d'... OK
+Deleting temporary file 'C:\Users\Aishwarya Temgire\AppData\Local\Temp\f2c04a9d87903f6a26bc9e7d'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\Aishwarya Temgire
+UserDataDirectoryPath: C:\Users\Aishwarya Temgire\.gcm
+GetCurrentDirectory(): C:\Users\Aishwarya Temgire\Documents\PP Squad Code Folder
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:64809/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.52.0.windows.1'
+Locating current repository...Git repository at 'C:/Users/Aishwarya Temgire/Documents/PP Squad Code Folder/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	core.fscache=true
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	core.symlinks=false
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	pull.rebase=false
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	credential.helper=manager
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Users/Aishwarya Temgire/AppData/Local/Programs/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/Aishwarya Temgire/.gitconfig	user.name=Aishawarya Temgire
+file:C:/Users/Aishwarya Temgire/.gitconfig	user.email=aishwarya.temgire@nsquarexperts.com
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/aditya-nsa/PPEngineeringSquad.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\Aishwarya Temgire\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\Aishwarya Temgire\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
